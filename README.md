@@ -179,3 +179,4 @@ All legislative consultation comments included in `data/synthetic/` are **synthe
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
+
